@@ -109,6 +109,47 @@ export default function ProfilePage() {
           </CardHeader>
           <CardContent className='space-y-8'>
             <Experience
+              company='CoreLytics'
+              title='Founder & CEO'
+              dates='Nov 2025 – Present'
+              points={[
+                'Founded corelytics.cloud, a cloud-platform engineering consultancy focused on automated, secure, scalable cloud solutions for enterprise and public-sector clients.',
+                'Designed and launched Cloud Explorer, a multi-cloud visibility and AI-driven discovery & orchestration platform that continuously ingests live metadata from provider APIs and maintains near–real-time infrastructure snapshots.',
+                'Engineered a living topology knowledge graph that unifies compute, network, storage, identity, and policy relationships across clouds, enabling recursive queries and explainable architecture mapping.',
+                'Implemented a hybrid Cognition Engine combining graph reasoning, symbolic compliance rules, and RAG over NIST 800-53, CIS, and FedRAMP sources to produce real-time compliance verification and risk insights.',
+                'Delivered an integrated visualization + narration experience where users explore interactive 2D/3D cloud maps and receive LLM-generated, audit-traceable narratives, executive summaries, and evidence-backed remediation guidance.',
+              ]}
+            />
+
+            <Experience
+              company='Health Equity'
+              title='Principal Linux Engineer | DevOps Lead'
+              dates=''
+              points={[
+                'Implemented a RAG-based chat interface for Azure resources, enabling conversational search and contextual querying across cloud data sources.',
+                'Integrated vector embeddings, semantic retrieval, and Azure OpenAI to support natural language questions about resources, configurations, and compliance status.',
+                'Developed a Security Controls chatbot leveraging compliance datasets (NIST 800-53, CIS, FedRAMP) to automate control validation, evidence generation, and policy interpretation.',
+                'Created a Python-based Cloud Explorer platform to dynamically map, query, and visualize multi-cloud assets across Azure and hybrid environments for unified compliance and operations visibility.',
+                'Built modular Python applications integrating API discovery, automation, and compliance scanning as a foundation for scalable DevOps and governance tooling.',
+              ]}
+            />
+
+            <Experience
+              company='Quzara'
+              title='Principal Cloud Engineer / DevOps & SRE Lead'
+              dates='Oct 2024 – Sept 2025 (Remote)'
+              points={[
+                'Azure architecture & security: Designed and deployed secure, scalable environments across Azure Commercial and US Gov, using Azure Firewall, NSGs, private networking, diagnostic policies, and centralized logging to meet FedRAMP High requirements.',
+                'TorchLite – Compliance Automation Framework: Led architecture and development of a headless Azure Container Instance (ACI) platform that automates security validation of Microsoft Graph API endpoints against NIST 800-53 controls.',
+                'Integrated GitHub Actions, Microsoft Graph API token management, and real-time reporting into a centralized compliance engine.',
+                'TorchShell – Interactive Cloud Engineering Toolkit: Created a container-based CLI leveraging prompt_toolkit, Azure CLI, and encrypted config stores to enable secure discovery, SSH validation, and cross-subscription automation.',
+                'NIST 800-53 control mapping & enforcement: Engineered a dynamic evaluator system parsing OSCAL catalogs and mapping Graph API endpoints to controls; implemented evidence validation and drift detection across Azure tenants to automate manual assessments.',
+                'Chef compliance & STIG enforcement: Designed and deployed centralized Chef Infra systems to enforce STIG and CIS baselines across Windows and Linux workloads using custom cookbooks for hardening and drift remediation.',
+                'Image standardization pipeline: Built secure VM image pipelines using Packer, Python, and Azure Image Gallery, integrating compliance checks and bootstrap logic for at-scale provisioning.',
+              ]}
+            />
+
+            <Experience
               company='BCU'
               title='Senior Cloud Engineer'
               dates='December 2023 – Present'

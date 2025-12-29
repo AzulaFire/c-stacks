@@ -20,8 +20,8 @@ export default function ResumePage() {
 
     // Trigger download
     const link = document.createElement('a');
-    link.href = '/Christopher_Stacks_Resume_Final'; // place resume.pdf in /public
-    link.download = 'Christopher_Stacks_Resume_Final.pdf';
+    link.href = '/Christopher_Stacks_Resume_Final.pdf'; // place resume.pdf in /public
+    link.download = '/Christopher_Stacks_Resume_Final.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
